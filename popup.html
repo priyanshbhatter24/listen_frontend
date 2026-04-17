@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Listen</h1>
+
+    <div id="status" class="status status-idle">
+      <span id="status-dot" class="status-dot"></span>
+      <span id="status-text">Idle</span>
+    </div>
+
+    <button id="select-btn" class="btn-primary">Select Area</button>
+
+    <div id="audio-section" class="audio-section hidden">
+      <audio id="audio-player" controls></audio>
+    </div>
+
+    <hr class="divider">
+
+    <details class="settings">
+      <summary>Settings</summary>
+      <label for="backend-url">Backend URL</label>
+      <input
+        type="text"
+        id="backend-url"
+        placeholder="http://localhost:8000"
+      />
+      <button id="save-settings" class="btn-secondary">Save</button>
+      <span id="save-status" class="save-status"></span>
+    </details>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
